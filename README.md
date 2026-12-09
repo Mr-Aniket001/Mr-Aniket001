@@ -17,8 +17,7 @@ I'm a Computer Science student (2025–2029) passionate about building practical
 * **Tools:** Git, GitHub, VS Code, Render
 
 ### Connect With Me
-* **Email:** [aniket11112006b@gmail.com](mailto:aniket11112006b@gmail.com)
-* **GitHub:** [Mr-Aniket001](https://github.com/Mr-Aniket001)
+* **Email:** [totontamal3249@gmail.com](mailto:totontamal3249@gmail.com)
 * **LinkedIn:** [Aniket Ghosh](https://www.linkedin.com/in/mr-aniket-ghosh-b2a141397)
 * **Instagram:** [@it_aniket_zx](https://www.instagram.com/it_aniket_zx)
 
