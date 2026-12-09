@@ -1,4 +1,4 @@
-# Hi, I'm Aniket
+# Hi, I'm Aniket 👋
 
 ### B.Tech CSE (AIML) Student | Python Developer | Exploring Artificial Intelligence
 
