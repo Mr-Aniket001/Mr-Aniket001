@@ -1,6 +1,6 @@
 # Hi, I'm Aniket
 
-### B.Tech CSE (AI/ML) Student | Python Developer | Exploring Artificial Intelligence
+### B.Tech CSE (AIML) Student | Python Developer | Exploring Artificial Intelligence
 
 I'm a Computer Science student (2025–2029) passionate about building practical web applications, exploring Artificial Intelligence, and turning ideas into working software.
 
@@ -24,6 +24,6 @@ I'm a Computer Science student (2025–2029) passionate about building practical
 
 # Beyond Coding
 ---
-* I love gaming.
+* I love mobile gaming.
 
 > *Always curious. Always building. Always learning.*
